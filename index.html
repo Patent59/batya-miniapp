@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>БАТЯ — бургерная</title><script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="header">
+  <img src="images/logo.jpg" class="logo" alt="БАТЯ">
+  <div class="address">Екатерининская улица, 134</div>
+</header>
+<section class="hero"><div><span class="eyebrow">БУРГЕРНАЯ «БАТЯ»</span><h1>Бургеры<br><em>с характером.</em></h1><p>Большой вкус. Серьёзный подход.</p></div><img src="images/burger.jpg" alt="Бургер"></section>
+<div class="sticky"><div id="categories" class="categories"></div></div>
+<main><div class="section-head"><h2 id="sectionTitle">Бургеры</h2><span id="count"></span></div><div id="products" class="products"></div></main>
+<div id="cartBar" class="cartbar hidden"><div><b id="cartCount">0 товаров</b><small id="cartTotal">0 ₽</small></div><button id="openCart">Корзина →</button></div>
+<div id="overlay" class="overlay hidden"><section class="sheet"><div class="sheet-head"><h2>Ваш заказ</h2><button id="closeCart" class="x">×</button></div><div id="cartLines"></div>
+<div class="total"><span>Итого</span><b id="modalTotal">0 ₽</b></div>
+<form id="checkout"><input name="name" placeholder="Ваше имя" required maxlength="60"><input name="phone" placeholder="Телефон для связи" required maxlength="30"><textarea name="comment" placeholder="Комментарий к заказу" maxlength="500"></textarea><button class="submit" type="submit">Оформить заказ</button></form>
+<p class="note">После отправки заказ поступит администратору в Telegram.</p></section></div>
+<div id="toast" class="toast"></div><script src="app.js"></script></body></html>
