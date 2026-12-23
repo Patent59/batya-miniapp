@@ -1,4 +1,4 @@
-const tg=window.Telegram?.WebApp;if(tg){tg.ready();tg.expand();tg.setHeaderColor?.("#ffffff");tg.setBackgroundColor?.("#ffffff")}
+const tg=window.Telegram?.WebApp;if(tg){tg.ready();tg.expand();tg.setHeaderColor?.("#080808");tg.setBackgroundColor?.("#080808")}
 let menu,category="Бургеры",cart={};const $=s=>document.querySelector(s);const rub=n=>`${n.toLocaleString("ru-RU")} ₽`;
 async function init(){menu=await fetch("data/menu.json").then(r=>r.json());renderCats();renderProducts();updateCart()}
 function renderCats(){$("#categories").innerHTML=menu.categories.map(c=>`<button class="cat ${c===category?"active":""}" data-cat="${c}">${c}</button>`).join("");document.querySelectorAll(".cat").forEach(b=>b.onclick=()=>{category=b.dataset.cat;renderCats();renderProducts()})}
