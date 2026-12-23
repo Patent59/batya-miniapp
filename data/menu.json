@@ -159,7 +159,7 @@
       "price": 260,
       "weight": "",
       "description": "Сосиска, сырный соус, расплавленный сыр и горчица.",
-      "image": "images/food_17.jpg"
+      "image": "images/food_16.jpg"
     },
     {
       "id": "p18",
@@ -168,7 +168,7 @@
       "price": 260,
       "weight": "",
       "description": "Сосиска, мягкая булочка, кетчуп и нежный сырный соус.",
-      "image": "images/food_18.jpg"
+      "image": "images/food_16.jpg"
     },
     {
       "id": "p19",
@@ -177,7 +177,7 @@
       "price": 50,
       "weight": "30 г",
       "description": "Нежный соус с насыщенным сырным вкусом.",
-      "image": "images/food_19.jpg"
+      "image": "images/food_16.jpg"
     },
     {
       "id": "p20",
@@ -186,7 +186,7 @@
       "price": 50,
       "weight": "30 г",
       "description": "Сливочный соус с чесноком и зеленью.",
-      "image": "images/food_20.jpg"
+      "image": "images/food_16.jpg"
     },
     {
       "id": "p21",
@@ -195,7 +195,7 @@
       "price": 50,
       "weight": "30 г",
       "description": "Пикантный соус с перцем и специями.",
-      "image": "images/food_01.jpg"
+      "image": "images/food_16.jpg"
     }
   ]
 }
