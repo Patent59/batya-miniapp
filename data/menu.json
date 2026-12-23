@@ -15,7 +15,7 @@
       "price": 400,
       "weight": "",
       "description": "Курица, сырный соус, расплавленный сыр, томаты и свежий огурец.",
-      "image": "images/food_01.jpg"
+      "image": "images/food_03.jpg"
     },
     {
       "id": "p2",
@@ -24,7 +24,7 @@
       "price": 390,
       "weight": "",
       "description": "Курица, картофель фри, капуста, томаты и фирменный соус.",
-      "image": "images/food_02.jpg"
+      "image": "images/food_04.jpg"
     },
     {
       "id": "p3",
@@ -33,7 +33,7 @@
       "price": 390,
       "weight": "",
       "description": "Курица, картофель фри, овощи и два фирменных соуса.",
-      "image": "images/food_03.jpg"
+      "image": "images/food_01.jpg"
     },
     {
       "id": "p4",
@@ -42,7 +42,7 @@
       "price": 400,
       "weight": "",
       "description": "Двойная порция сыра, курица, томаты, огурец и сырный соус.",
-      "image": "images/food_04.jpg"
+      "image": "images/food_03.jpg"
     },
     {
       "id": "p5",
@@ -87,7 +87,7 @@
       "price": 290,
       "weight": "",
       "description": "Курица, картофель фри, хрустящий лук и соус.",
-      "image": "images/food_09.jpg"
+      "image": "images/food_04.jpg"
     },
     {
       "id": "p10",
@@ -96,7 +96,7 @@
       "price": 310,
       "weight": "",
       "description": "Курица, сырный соус, сыр и свежие овощи.",
-      "image": "images/food_10.jpg"
+      "image": "images/food_03.jpg"
     },
     {
       "id": "p11",
@@ -105,7 +105,7 @@
       "price": 400,
       "weight": "",
       "description": "Говядина, сыр, томаты, огурец, салат и бургер-соус в тёплой лепёшке.",
-      "image": "images/food_11.jpg"
+      "image": "images/food_08.jpg"
     },
     {
       "id": "p12",
@@ -114,7 +114,7 @@
       "price": 380,
       "weight": "",
       "description": "Сочная сосиска, курица, овощи, картофель фри и соус.",
-      "image": "images/food_12.jpg"
+      "image": "images/food_01.jpg"
     },
     {
       "id": "p13",
@@ -123,7 +123,7 @@
       "price": 290,
       "weight": "",
       "description": "Сосиска, свежие овощи, кетчуп и горчичный соус.",
-      "image": "images/food_13.jpg"
+      "image": "images/food_09.jpg"
     },
     {
       "id": "p14",
@@ -132,7 +132,7 @@
       "price": 300,
       "weight": "",
       "description": "Курица, сыр, салат, томаты и фирменный соус в мягкой булочке.",
-      "image": "images/food_14.jpg"
+      "image": "images/burger.jpg"
     },
     {
       "id": "p15",
@@ -141,7 +141,7 @@
       "price": 300,
       "weight": "",
       "description": "Курица, картофель фри, овощи и фирменный соус.",
-      "image": "images/food_15.jpg"
+      "image": "images/food_04.jpg"
     },
     {
       "id": "p16",
@@ -150,7 +150,7 @@
       "price": 260,
       "weight": "",
       "description": "Сосиска, хрустящий бекон, жареный лук и соус барбекю.",
-      "image": "images/food_16.jpg"
+      "image": "images/food_09.jpg"
     },
     {
       "id": "p17",
@@ -159,7 +159,7 @@
       "price": 260,
       "weight": "",
       "description": "Сосиска, сырный соус, расплавленный сыр и горчица.",
-      "image": "images/food_01.jpg"
+      "image": "images/food_10.jpg"
     },
     {
       "id": "p18",
@@ -168,7 +168,7 @@
       "price": 260,
       "weight": "",
       "description": "Сосиска, мягкая булочка, кетчуп и нежный сырный соус.",
-      "image": "images/food_02.jpg"
+      "image": "images/food_11.jpg"
     },
     {
       "id": "p19",
@@ -177,7 +177,7 @@
       "price": 50,
       "weight": "30 г",
       "description": "Нежный соус с насыщенным сырным вкусом.",
-      "image": "images/food_03.jpg"
+      "image": "images/food_16.jpg"
     },
     {
       "id": "p20",
@@ -186,7 +186,7 @@
       "price": 50,
       "weight": "30 г",
       "description": "Сливочный соус с чесноком и зеленью.",
-      "image": "images/food_04.jpg"
+      "image": "images/food_16.jpg"
     },
     {
       "id": "p21",
@@ -195,7 +195,7 @@
       "price": 50,
       "weight": "30 г",
       "description": "Пикантный соус с перцем и специями.",
-      "image": "images/food_05.jpg"
+      "image": "images/food_16.jpg"
     }
   ]
 }
