@@ -105,7 +105,7 @@
       "price": 400,
       "weight": "",
       "description": "Говядина, сыр, томаты, огурец, салат и бургер-соус в тёплой лепёшке.",
-      "image": "images/food_08.jpg"
+      "image": "images/roll_burger.jpg"
     },
     {
       "id": "p12",
@@ -114,7 +114,7 @@
       "price": 380,
       "weight": "",
       "description": "Сочная сосиска, курица, овощи, картофель фри и соус.",
-      "image": "images/food_01.jpg"
+      "image": "images/roll_dog.jpg"
     },
     {
       "id": "p13",
@@ -123,7 +123,7 @@
       "price": 290,
       "weight": "",
       "description": "Сосиска, свежие овощи, кетчуп и горчичный соус.",
-      "image": "images/food_09.jpg"
+      "image": "images/roll_classic.jpg"
     },
     {
       "id": "p14",
@@ -132,7 +132,7 @@
       "price": 300,
       "weight": "",
       "description": "Курица, сыр, салат, томаты и фирменный соус в мягкой булочке.",
-      "image": "images/burger.jpg"
+      "image": "images/roll_chicken.jpg"
     },
     {
       "id": "p15",
@@ -177,7 +177,7 @@
       "price": 50,
       "weight": "30 г",
       "description": "Нежный соус с насыщенным сырным вкусом.",
-      "image": "images/food_16.jpg"
+      "image": "images/sauce_cheese.jpg"
     },
     {
       "id": "p20",
@@ -186,7 +186,7 @@
       "price": 50,
       "weight": "30 г",
       "description": "Сливочный соус с чесноком и зеленью.",
-      "image": "images/food_16.jpg"
+      "image": "images/sauce_garlic.jpg"
     },
     {
       "id": "p21",
@@ -195,7 +195,7 @@
       "price": 50,
       "weight": "30 г",
       "description": "Пикантный соус с перцем и специями.",
-      "image": "images/food_16.jpg"
+      "image": "images/sauce_spicy.jpg"
     }
   ]
 }
